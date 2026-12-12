@@ -9,3 +9,4 @@ I like Linux, networking, self-hosting and open-source software.
 **Interests:** homelab, home automation, LoRa mesh networks, local AI
 
 > I don't need directions. I have a static route.
+> It doesnt't work ? Stay calm <u>it's always dns</u>
